@@ -46,7 +46,7 @@ function CreativeMind() {
                 </h2>
               </motion.div>
             </div>
-            <div className='grid md:grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-8'>
+            <div className='grid md:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-8 justify-items-center'>
               {creativeMindList?.map((item: any, index: any) => {
                 return (
                   <motion.div {...bottomAnimation(index)} key={index}>
